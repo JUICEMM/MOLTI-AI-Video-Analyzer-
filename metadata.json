@@ -1,0 +1,5 @@
+{
+  "name": "MOLTI AI Video Analyzer",
+  "description": "An AI-powered dashboard to analyze video performance from platforms like YouTube, TikTok, and Instagram. It provides data-driven insights on reach, engagement, content structure, and offers actionable suggestions for content creators.",
+  "requestFramePermissions": []
+}
